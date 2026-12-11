@@ -1,0 +1,6 @@
+{
+  "mode": "additive",
+  "enableMcp": true,
+  "toolProfile": "lean",
+  "routeShell": false
+}
